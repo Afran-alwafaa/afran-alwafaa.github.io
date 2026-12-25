@@ -7,16 +7,16 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:Arial,sans-serif;background:#fff8f0;color:#4a2c14;line-height:1.7}
-header{background:#5a3317;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
-.logo{font-size:24px;font-weight:bold}
+header{background:#5a3317;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:22px;font-weight:bold}
 .logo span{color:#f2b544}
-nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+nav a{color:#fff;text-decoration:none;margin:0 6px;font-size:14px}
 .hero{background:linear-gradient(rgba(60,32,10,.65),rgba(60,32,10,.65)),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200') center/cover;color:#fff;text-align:center;padding:90px 20px}
 .hero .badge{font-size:70px}
 .hero h1{font-size:48px;margin:10px 0}
 .hero h1 span{color:#f2b544}
 .hero p{font-size:21px;margin-bottom:25px}
-.btn{display:inline-block;background:#f2b544;color:#4a2c14;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}
+.btn{display:inline-block;background:#f2b544;color:#4a2c14;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px;border:none;font-size:16px;cursor:pointer}
 .btn.green{background:#25d366;color:#fff}
 section{padding:55px 20px;max-width:1100px;margin:auto;text-align:center}
 h2{font-size:34px;margin-bottom:10px;color:#5a3317}
@@ -30,6 +30,13 @@ h2{font-size:34px;margin-bottom:10px;color:#5a3317}
 .features h2{color:#f2b544}
 .features .cards{max-width:1100px;margin:auto}
 .features .card{background:rgba(255,255,255,.08);color:#fff;box-shadow:none}
+.loyalty{background:linear-gradient(135deg,#f2b544,#e07b1f);max-width:none;color:#fff}
+.loyalty h2{color:#fff}
+.loyalty .sub{color:#fff3dd}
+.loyalty .card{color:#4a2c14}
+.points-box{background:#fff;color:#4a2c14;max-width:500px;margin:35px auto 0;border-radius:18px;padding:30px;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+.points-box input{width:100%;padding:14px;border:2px solid #f2b544;border-radius:12px;font-size:17px;text-align:center;margin:12px 0}
+#pointsResult{font-weight:bold;color:#c47b12;margin-top:12px;font-size:18px}
 .info{background:#fff;border-radius:18px;padding:30px;box-shadow:0 4px 18px rgba(0,0,0,.08);font-size:19px}
 .info p{margin:12px 0}
 footer{background:#3d2110;color:#fff;text-align:center;padding:25px}
@@ -42,6 +49,7 @@ footer span{color:#f2b544}
 <div class="logo">🥖 أفران <span>الوفاء</span></div>
 <nav>
 <a href="#products">منتجاتنا</a>
+<a href="#loyalty">نقاط الولاء</a>
 <a href="#about">عنّا</a>
 <a href="#contact">تواصل</a>
 </nav>
@@ -52,6 +60,7 @@ footer span{color:#f2b544}
 <h1>أفران <span>الوفاء</span></h1>
 <p>خبز طازج ومناقيش على الصاج، من الفرن لعندك دغري</p>
 <a class="btn" href="#products">شوف منتجاتنا</a>
+<a class="btn" href="#loyalty">⭐ نقاط الولاء</a>
 <!-- عدّل رقم الواتساب هون -->
 <a class="btn green" href="https://wa.me/96100000000">اطلب واتساب</a>
 </div>
@@ -66,6 +75,25 @@ footer span{color:#f2b544}
 <div class="card"><div class="icon">🥐</div><h3>كرواسون</h3><p>شوكولا، جبنة، وزعتر</p><div class="price">السعر: --- ل.ل</div></div>
 <div class="card"><div class="icon">🍕</div><h3>بيتزا</h3><p>بيتزا على الطلب بعدة نكهات</p><div class="price">السعر: --- ل.ل</div></div>
 <div class="card"><div class="icon">🥨</div><h3>كعك ومعجنات</h3><p>كعك، فطاير، ومعجنات مشكلة</p><div class="price">السعر: --- ل.ل</div></div>
+</div>
+</section>
+
+<section class="loyalty" id="loyalty">
+<h2>⭐ نظام نقاط الولاء</h2>
+<p class="sub">كل ما اشتريت أكتر، كل ما ربحت أكتر</p>
+<div class="cards" style="max-width:1100px;margin:auto">
+<!-- عدّل النقاط والمكافآت هون -->
+<div class="card"><div class="icon">🛒</div><h3>اجمع نقاط</h3><p>كل --- ل.ل بتشتري فيها = نقطة وحدة</p></div>
+<div class="card"><div class="icon">🎁</div><h3>بدّل نقاطك</h3><p>--- نقطة = منقوشة مجاناً</p></div>
+<div class="card"><div class="icon">👑</div><h3>زبون الوفاء</h3><p>--- نقطة = خصم ---٪ على طلبك</p></div>
+</div>
+<div class="points-box">
+<div style="font-size:45px">⭐</div>
+<h3>شوف نقاطك</h3>
+<p>حط رقم تلفونك لتشوف كم نقطة عندك</p>
+<input type="tel" id="phone" placeholder="03 000 000">
+<button class="btn" onclick="checkPoints()">شوف نقاطي</button>
+<div id="pointsResult"></div>
 </div>
 </section>
 
@@ -99,6 +127,15 @@ footer span{color:#f2b544}
 🥖 أفران <span>الوفاء</span> © 2026<br>
 خبز طازج كل يوم
 </footer>
+
+<script>
+function checkPoints(){
+var phone=document.getElementById('phone').value.trim();
+var result=document.getElementById('pointsResult');
+if(phone===''){result.innerHTML='حط رقم تلفونك بالأول 📱';return;}
+http://result.innerHTML='أهلاً فيك! نقاطك رح تظهر هون قريباً ⭐<br>للاستفسار عن نقاطك، راسلنا واتساب';
+}
+</script>
 
 </body>
 </html>
