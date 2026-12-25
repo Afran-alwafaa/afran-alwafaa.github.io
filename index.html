@@ -3,16 +3,102 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>أفران الوفاء</title>
+<title>أفران الوفاء | خبز ومناقيش طازجة</title>
 <style>
-body{font-family:Arial,sans-serif;text-align:center;padding:50px 20px;background:#fff8f0;color:#5a3317}
-h1{font-size:42px}
-p{font-size:20px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fff8f0;color:#4a2c14;line-height:1.7}
+header{background:#5a3317;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.logo{font-size:24px;font-weight:bold}
+.logo span{color:#f2b544}
+nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:15px}
+.hero{background:linear-gradient(rgba(60,32,10,.65),rgba(60,32,10,.65)),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200') center/cover;color:#fff;text-align:center;padding:90px 20px}
+.hero .badge{font-size:70px}
+.hero h1{font-size:48px;margin:10px 0}
+.hero h1 span{color:#f2b544}
+.hero p{font-size:21px;margin-bottom:25px}
+.btn{display:inline-block;background:#f2b544;color:#4a2c14;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:5px}
+.btn.green{background:#25d366;color:#fff}
+section{padding:55px 20px;max-width:1100px;margin:auto;text-align:center}
+h2{font-size:34px;margin-bottom:10px;color:#5a3317}
+.sub{color:#8a6a4a;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border-radius:18px;padding:25px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.card .icon{font-size:52px}
+.card h3{margin:10px 0 5px;font-size:22px}
+.price{color:#c47b12;font-weight:bold;font-size:19px;margin-top:10px}
+.features{background:#5a3317;color:#fff;max-width:none}
+.features h2{color:#f2b544}
+.features .cards{max-width:1100px;margin:auto}
+.features .card{background:rgba(255,255,255,.08);color:#fff;box-shadow:none}
+.info{background:#fff;border-radius:18px;padding:30px;box-shadow:0 4px 18px rgba(0,0,0,.08);font-size:19px}
+.info p{margin:12px 0}
+footer{background:#3d2110;color:#fff;text-align:center;padding:25px}
+footer span{color:#f2b544}
 </style>
 </head>
 <body>
-<h1>🥖 أفران الوفاء</h1>
-<p>أهلاً وسهلاً فيكم</p>
-<p>خبز طازج كل يوم</p>
+
+<header>
+<div class="logo">🥖 أفران <span>الوفاء</span></div>
+<nav>
+<a href="#products">منتجاتنا</a>
+<a href="#about">عنّا</a>
+<a href="#contact">تواصل</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="badge">🥖</div>
+<h1>أفران <span>الوفاء</span></h1>
+<p>خبز طازج ومناقيش على الصاج، من الفرن لعندك دغري</p>
+<a class="btn" href="#products">شوف منتجاتنا</a>
+<!-- عدّل رقم الواتساب هون -->
+<a class="btn green" href="https://wa.me/96100000000">اطلب واتساب</a>
+</div>
+
+<section id="products">
+<h2>منتجاتنا</h2>
+<p class="sub">كل شي بينعمل طازج كل يوم</p>
+<div class="cards">
+<div class="card"><div class="icon">🫓</div><h3>منقوشة زعتر</h3><p>زعتر بلدي وزيت زيتون على عجينة طرية</p><div class="price">السعر: --- ل.ل</div></div>
+<div class="card"><div class="icon">🧀</div><h3>منقوشة جبنة</h3><p>جبنة دايبة على عجينة دهبية</p><div class="price">السعر: --- ل.ل</div></div>
+<div class="card"><div class="icon">🍞</div><h3>خبز عربي</h3><p>ربطات خبز طازجة كل صباح</p><div class="price">السعر: --- ل.ل</div></div>
+<div class="card"><div class="icon">🥐</div><h3>كرواسون</h3><p>شوكولا، جبنة، وزعتر</p><div class="price">السعر: --- ل.ل</div></div>
+<div class="card"><div class="icon">🍕</div><h3>بيتزا</h3><p>بيتزا على الطلب بعدة نكهات</p><div class="price">السعر: --- ل.ل</div></div>
+<div class="card"><div class="icon">🥨</div><h3>كعك ومعجنات</h3><p>كعك، فطاير، ومعجنات مشكلة</p><div class="price">السعر: --- ل.ل</div></div>
+</div>
+</section>
+
+<section class="features" id="about">
+<h2>ليش أفران الوفاء؟</h2>
+<p class="sub" style="color:#e8d5bd">الوفاء بالطعم، كل يوم</p>
+<div class="cards">
+<div class="card"><div class="icon">🔥</div><h3>طازج من الفرن</h3><p>منخبز على مدار النهار، ما منبيع بايت</p></div>
+<div class="card"><div class="icon">🌾</div><h3>مكونات بلدية</h3><p>طحين وزعتر وزيت من أجود الأنواع</p></div>
+<div class="card"><div class="icon">🛵</div><h3>توصيل سريع</h3><p>منوصّل لعندك سخن وطازج</p></div>
+<div class="card"><div class="icon">❤️</div><h3>صنع بحب</h3><p>خبرة سنين وطعم بيذكّرك بالضيعة</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>زورونا أو اطلبوا</h2>
+<p class="sub">منستقبلكن كل أيام الأسبوع</p>
+<div class="info">
+<!-- عدّل العنوان والدوام والأرقام هون -->
+<p>📍 العنوان: ---</p>
+<p>🕐 الدوام: من --- صباحاً حتى --- مساءً</p>
+<p>📞 تلفون: 00/000000</p>
+<p>💬 واتساب: 00/000000</p>
+<br>
+<a class="btn green" href="https://wa.me/96100000000">راسلنا واتساب</a>
+<a class="btn" href="tel:+96100000000">اتصل فينا</a>
+</div>
+</section>
+
+<footer>
+🥖 أفران <span>الوفاء</span> © 2026<br>
+خبز طازج كل يوم
+</footer>
+
 </body>
 </html>
